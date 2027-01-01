@@ -1,0 +1,8 @@
+{
+  "name": "roxy-library",
+  "productName": "Roxy图书馆",
+  "version": "2.1.9",
+  "main": "main.js",
+  "description": "本地模型与创作素材管理",
+  "license": "GPL-3.0-only"
+}

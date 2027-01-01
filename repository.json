@@ -1,0 +1,14 @@
+{
+  "name": "roxy-ai-asset-manager",
+  "description": "Local AI asset manager for ComfyUI, LoRA models, workflows, images and videos.",
+  "topics": [
+    "comfyui",
+    "lora",
+    "civitai",
+    "asset-manager",
+    "stable-diffusion",
+    "image-management",
+    "windows"
+  ],
+  "license": "GPL-3.0-only"
+}
